@@ -274,7 +274,7 @@ footer code{color:#FCF4CF}
    <p class="lead">Kolejność, która najszybciej zbliża grę do kolumny „Powinno być”.</p>
    <ul class="notes">
     <li><b>Antoni: tak, nie albo zmiana przy pięciu propozycjach.</b><small>Zgłoszenie 232. Bez tego nie powstają grafiki, sprawy ani nowe słowa kluczowe. Przy okazji miejsce karty Moszego.</small></li>
-    <li><b>Antoni: kiedy gracz trafia na Stadion, w M1 czy w M3?</b><small>Od tego zależy, czy sklep, Sè-Bek, Tumu(L)ec, Tankist i Makumba są naprawdę w M1.</small></li>
+    <li><b>Zamknięte: Stadion w M1, tylko jako poboczny.</b><small>Antoni, 26.12: fabuła tam nie prowadzi, gracz może tam trafić w misji pobocznej. Sè-Bek, Tumu(L)ec, Tankist i Makumba zostają w M1 jako poboczne. Sklep otwiera się też po ukończeniu M1 (D-19).</small></li>
     <li><b>Antoni: gdzie gracz znajduje „Awarię Ogrzewania”?</b><small>Zgłoszenie 248. W M5 byłyby już trzy nowe mechaniki, a D-18 pozwala na dwie. Propozycja: przenieść ją do M1.</small></li>
     <li><b>Marcin: talie dla Kolejarza, Serwisanta, Nowego, Wrony i Czarnego Romana.</b><small>Nie zależą od odpowiedzi Antoniego. Można je ułożyć i sprawdzić botami przed scenami.</small></li>
     <li><b>Marcin: Pracownia i Maria jako tradycje, Ostatni Świt jako akcja.</b><small>Panel ma już potrzebne efekty. Najpierw karty, źródła dopiero razem ze scenami.</small></li>
@@ -339,7 +339,7 @@ const I=[
 {l:'find',c:'m1',st:'live',t:'Zamieszanie na Centralnym x2',r:'akcja 2: 2 obrażenia wrogiej postaci',k:['Akcja'],d:'Na końcu ucieczki przez pasaż Centralnego. Jedyna akcja w serii 1997.',src:'kampania-1997.js: ZNALEZISKA[m1-z]'},
 {l:'find',c:'m1',st:'live',t:'Usztywniany Pokrowiec',r:'przedmiot 2: +1/+2',d:'Sprawa „Szew, który wytrzyma” na Stadionie albo montaż u Nowego (M3), do 3 kopii.',src:'kampania-1997.js: PRZEDMIOTY[pokrowiec]'},
 // M1 sklep
-{l:'shop',c:'m1',st:'live',t:'Sklep się otwiera',r:'po wizycie na stoisku na Stadionie',d:'Cena: 5 $ x (koszt + 1) x rzadkość (1, 2, 4). Bez unikatowych, limit 3 kopie razem z kampanią. Od T-186 karty i sklep są w jednej zakładce „Karty” z filtrami.',src:'sklep-core.js: dostep, oferta; D-13'},
+{l:'shop',c:'m1',st:'live',t:'Sklep się otwiera',r:'po ukończeniu M1 albo wcześniej, po wizycie na stoisku na Stadionie',d:'Po pierwszej partii Dresiarz podpowiada, gdzie jest stoisko. Cena: 5 $ x (koszt + 1) x rzadkość (1, 2, 4). Bez unikatowych, limit 3 kopie razem z kampanią. Od T-186 karty i sklep są w jednej zakładce „Karty” z filtrami.',src:'odblokowania.js: sprawdzSklep; sklep-core.js: dostep, oferta; D-13, D-19'},
 {l:'shop',c:'m1',st:'live',t:'8 kart z rezerwy D-10',r:'15-120 $',k:['Szarża'],d:'Działo Ostatni Argument, Gumotron, Magnetofon Kaszpirowski, Ładowarka Polowa, Pager z Giełdy, Skórzana Kurtka, Franek Kimono, Skejci spod Witosa. Do tego Adi „Zwolnij” 1: 0/2 Straż za 10 $, tylko ze sklepu.',src:'lk-engine.js: LK.swit97.RESERVE; T-087'},
 {l:'shop',c:'m1',st:'live',t:'9 kart broni i ubrań (T-090)',r:'10-120 $',d:'Klucz Warsztatowy, Buty Trekkingowe, Pałka Teleskopowa, Łapa Automatu, Wygodne Adidasy, Zimowy Płaszcz, Łom, Kij Treningowy, Kamizelka Ochronna. Zaimportowane, są w opublikowanej wersji kart.',src:'03_ODBIORY/T-090/karty.json'},
 {l:'shop',c:'m1',st:'live',t:'Kolejne kopie kart przeciwników',r:'po pierwszej wygranej, 20-60 $',d:'Portier, Czajka, Gospodarz, Makumba, Sè-Bek, Tankist, Mentzen. Unikatowi Nowy i Wrona nigdy.',src:'panel/sklep-core.js: przeciwnicy'},
