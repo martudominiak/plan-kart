@@ -185,7 +185,7 @@ footer code{color:#FCF4CF}
   <p><a href="#zostalo">Co zostało do zrobienia, gdzie i kto</a></p>
   <p><a href="#dla-antoniego">Dla Antoniego: jakie sprawy i postacie dodać w grze</a></p>
   <div class="warn">Pełne spoilery. Tylko dla zespołu 1997, nie pokazywać graczom premiery.</div>
-  <div class="meta">Stan na 28.12.2026: opublikowana wersja kart 22, 69 kart i 31 źródeł. Wszystko z T-211 do T-222 działa w grze. Zapis kart: koszt: atak/zdrowie, przedmiot +atak/+zdrowie.</div>
+  <div class="meta">Stan na 28.12.2026: opublikowana wersja kart 22, 69 kart i 31 źródeł. Wszystko z T-211 do T-222 i T-226 działa w grze. Zapis kart: koszt: atak/zdrowie, przedmiot +atak/+zdrowie.</div>
  </div>
 </header>
 
@@ -215,6 +215,8 @@ footer code{color:#FCF4CF}
    <li><b>W grze: Rosół na Drogę.</b><span>Pierwsza karta kampanii z Regeneracją (T-220). Adam daje ją Henrykowi w M5, po rozmowie przed wyjazdem do Krakowa. To świadomy wyjątek od limitu dwóch nowych mechanik na misję (D-18). Grafika jest robocza.</span></li>
    <li><b>W grze: pominięte karty w sklepie.</b><span>Kto skończył M2 bez Podróżnego, Kolejarza, Czajki, Gospodarza albo Radia, kupi brakującą kartę u handlarza. Pasażerkę kupi po finale. Zawsze jedna kopia (T-221).</span></li>
    <li><b>Nowe w grze: Człowiek w Czapce.</b><span>Pierwsza karta kampanii z Zabójczym (T-222). Po M4 mężczyzna z Dworca Centralnego, przed którym Henryk uciekał w M1, proponuje partię kart. Kartę można zdobyć do 3 razy, także po finale. Grafika jest robocza. „Obiad dla księdza” z M2 zostaje pomysłem na zadanie bez nowej mechaniki.</span></li>
+   <li><b>Nowe w grze: widać, która odpowiedź otwiera partię.</b><span>Ma czerwoną krawędź, podpis „Partia kart” i logo Legend. Henryk odpowiada każdemu przeciwnikowi inaczej, a nie wszystkim „Rozdawaj.” (T-226).</span></li>
+   <li><b>W przygotowaniu: nowa karta od razu do talii.</b><span>Okno po zdobyciu karty dostanie przyciski „Dodaj do talii”, „Zarządzaj talią” i „Pomiń”. Dziś w kampanii gra się zawsze talią startową, a własna talia działa tylko online. Po zmianie pierwsza dodana karta zrobi z talii startowej własną, wspólną dla kampanii i gry online (T-227).</span></li>
   </ul>
  </div>
 </section>
@@ -243,7 +245,7 @@ footer code{color:#FCF4CF}
    </ul></div>
    <div><h3>Zasady</h3><ul class="notes">
     <li><b>Pojedynki są opcjonalne.</b><small>Przegrana ani pominięcie nie blokuje głównej fabuły.</small></li>
-    <li><b>Jak otworzyć partię z gry.</b><small>W rozmowie odpowiedź <code>['Rozdawaj.','duel']</code> i pole <code>duel:'portier'</code>, jak u Portiera w <code>registry.js</code>. Na planszy punkt z polem <code>karty</code>, jak u Makumby. Identyfikatory są w <code>prototype/dane/kampania-1997.js</code>.</small></li>
+    <li><b>Jak otworzyć partię z gry.</b><small>W rozmowie odpowiedź <code>['Jedna. Nikomu nie powiem.','duel']</code> i pole <code>duel:'portier'</code>, jak u Portiera w <code>registry.js</code>. Na planszy punkt z polem <code>karty</code>, jak u Makumby. Identyfikatory są w <code>prototype/dane/kampania-1997.js</code>.</small></li>
     <li><b>Marcin robi resztę:</b> talie, karty w silniku i w panelu oraz przyznanie nagrody.</li>
    </ul></div>
   </div>
@@ -311,6 +313,8 @@ footer code{color:#FCF4CF}
     <li><b>Karta Uzdrowiciela od M3, Moszego od M5.</b><small>Marcin, 27.12. Pierwsza część zostaje od M1, sprawę zamyka druga wizyta i od razu daje kartę.</small></li>
     <li><b>Adam po kampanii kosztuje 7.</b><small>Marcin, 27.12, po symulacji z T-219.</small></li>
     <li><b>Pominiętą kartę można kupić, ale dopiero po misji.</b><small>D-13, T-221. Podróżny, Kolejarz, Czajka, Gospodarz i Radio po M2, Pasażerka po finale.</small></li>
+    <li><b>Talia z kart 1997 może mieć od 30 do 50 kart.</b><small>Marcin, 28.12. Talie Legend zostają przy 30-40. Wejdzie do gry razem z T-227.</small></li>
+    <li><b>Każda postać mówi po swojemu, Henryk też.</b><small>Marcin, 27 i 28.12. Teksty nagrane przez Antoniego zostają bez zmian.</small></li>
     <li><b>Kminkowicze 28.02, TGINB 1.03.</b><small>Piąty i szósty dzień po premierze M1.</small></li>
     <li><b>Stadion w M1, tylko jako poboczny.</b><small>Antoni, 26.12: fabuła tam nie prowadzi, gracz może tam trafić w misji pobocznej. Sè-Bek, Tumu(L)ec, Tankist i Makumba zostają w M1 jako poboczne. Sklep otwiera się też po ukończeniu M1 (D-19).</small></li>
    </ul>
@@ -322,7 +326,7 @@ footer code{color:#FCF4CF}
  <div class="wrap">
   <p>Gra bierze karty z wersji opublikowanej w panelu, a jej w repo nie ma. Według T-078 inne liczby niż w kodzie mają też Czajka 3: 1/5, Makumba 4: 5/3, Franek Kimono 3: 4/2, Dresiarze 3: 4/2 i Skejci 2: 2/2. Na osi przy tych kartach są liczby z kodu.</p>
   <p>Źródła: <code>prototype/dane/kampania-1997.js</code> (pojedynki, nagrody, znaleziska), <code>prototype/vendor/gk-engine/lk-engine.js</code> (karty, słowa kluczowe, talia startowa), <code>prototype/pojedynek/sklep-core.js</code>, <code>02_DECYZJE/D-10</code> i <code>D-13</code>, <code>03_ODBIORY/T-090</code>, PR 1997#218 i #219, transkrypcja spotkania 21.12.2026.</p>
-  <p>Pierwsza wersja: 21.12.2026. Porównanie „jest” i „powinno być”: 26.12.2026, T-191. Stan po publikacji kart: 27.12.2026, T-206, T-207, T-209, T-211, T-212, T-214, T-215, T-217, T-219, T-220 i T-221. Lista „Co zostało do zrobienia”: 28.12.2026, T-223. Człowiek w Czapce: T-222, w wersji kart 22 (T-225). Decyzje: D-18, D-20, D-21. Starsze drzewko misji (04_PLANY/drzewko-misji, 14.12) ma nieaktualny plan nagród. Opis i stan: 04_PLANY/plan-kart/README.md.</p>
+  <p>Pierwsza wersja: 21.12.2026. Porównanie „jest” i „powinno być”: 26.12.2026, T-191. Stan po publikacji kart: 27.12.2026, T-206, T-207, T-209, T-211, T-212, T-214, T-215, T-217, T-219, T-220 i T-221. Lista „Co zostało do zrobienia”: 28.12.2026, T-223. Człowiek w Czapce: T-222, w wersji kart 22 (T-225). Kwestie i logo przy partiach: T-226. Własna talia: T-227, w przygotowaniu. Decyzje: D-18, D-20, D-21. Starsze drzewko misji (04_PLANY/drzewko-misji, 14.12) ma nieaktualny plan nagród. Opis i stan: 04_PLANY/plan-kart/README.md.</p>
  </div>
 </footer>
 
@@ -502,18 +506,21 @@ function stairs(){
  document.getElementById('stairs').innerHTML=h;
 }
 const JM={
- start:['Talia startowa i cztery słowa kluczowe działają.','Bez zmian.','nic',''],
+ start:['Talia startowa i cztery słowa kluczowe działają.','Pierwsza dodana karta zmienia talię startową we własną, do 50 kart.','żadnej karty, tylko dodawanie do talii (T-227)','Claude, Marcin'],
  m1:['7 pojedynków, 3 minigry, Bilet, Radio, Zamieszanie, Pokrowiec, Korwin i Awaria Ogrzewania. Otwiera się sklep.','Dochodzi pojedynek z Osiłkami.','Osiłki: ilustracja, scena, karta i talia','Antoni, Claude'],
  m2:['Pojedynek z Krewkim Kolejarzem i Podróżny z Peronu z Ad vocem.','Bez zmian. Limit nowych mechanik w M2 jest pełny.','żadnej karty, tylko docelowa grafika Podróżnego','Antoni'],
  m3:['Pięść Profesora i Pancerz Turbo z montażu u Nowego, Uzdrowiciel za seans, Pracownia jako tradycja.','Pojedynki z Serwisantem i Starym Cinkciarzem, Złożona dycha, Aparat na Film.','włączenie „Kursu dnia”, powrót Serwisanta z talią, karta Aparatu','Claude, Antoni, Marcin'],
- m4:['Pojedynek z Nowym, który ma Wezwanie.','Dochodzi pojedynek z Człowiekiem w Czapce, który ma Zabójczego. Limit nowych mechanik w M4 jest wtedy pełny.','docelowa grafika Człowieka w Czapce, dwa nagrania Nowego','Antoni'],
+ m4:['Pojedynki z Nowym, który ma Wezwanie, i z Człowiekiem w Czapce, który ma Zabójczego.','Bez zmian. Limit nowych mechanik w M4 jest pełny.','żadnej karty, tylko docelowa grafika Człowieka w Czapce, dwa nagrania Nowego','Antoni'],
  m5:['Mosze za sprawę „Zaświadczenie o życiu”, pojedynek z Wroną, Reaktor Maria jako tradycja i Rosół na Drogę z Regeneracją.','Bez zmian.','żadnej karty, tylko docelowa grafika Rosołu i dwa nagrania Wrony','Antoni'],
  m6:['Pojedynek z Czarnym Romanem po finale, Ostatni Świt jako akcja i Pasażerka z Łabędzim Śpiewem.','Bez zmian. Limit nowych mechanik w M6 jest pełny.','żadnej karty, tylko docelowa grafika Pasażerki','Antoni'],
  po:['Henryk i Adam za ukończenie kampanii. Kminkowicze i TGINB gotowe, czekają na premierę.','Oba zestawy w sklepie, prezenty dla klubu.','rejestracja ludzi, prezenty, premiery, włączenie TGINB, publikacja oferty','Marcin']
 };
 // co zostało: [misja, rodzaj, nazwa, gdzie, co zrobić, kto]
-const RODZ={karta:'brakuje karty',grafika:'grafika',nagranie:'nagranie',tekst:'tekst',proba:'próba w grze',panel:'panel',premiera:'premiera'};
+const RODZ={karta:'brakuje karty',grafika:'grafika',nagranie:'nagranie',tekst:'tekst',proba:'próba w grze',panel:'panel',premiera:'premiera',gra:'zmiana w grze'};
 const Z=[
+ ['start','gra','Nowa karta od razu do talii','okno „Nowa karta”, partie w kampanii, zakładka Talie','Przyciski „Dodaj do talii”, „Zarządzaj talią” i „Pomiń”, własna talia w kampanii i limit 50 kart. Prace trwają. Na końcu Marcin uruchomi migrację.',['Claude','Marcin']],
+ ['start','gra','Siła przeciwników','talie w panelu','Z własną talią kampania będzie łatwiejsza. Symulacja pokaże, komu wzmocnić talię, a Marcin zdecyduje.',['Claude','Marcin']],
+ ['start','proba','Wejście do partii','rozmowy z przeciwnikami','Sprawdzić, czy odpowiedź z logo Legend otwiera stół i czy kwestie pasują do postaci.',['Marcin','Testerzy']],
  ['m1','karta','Osiłki z Jarmarku','Stadion, alejki po eskorcie Makumby','Narysować dwóch nowych mężczyzn: sylwetki do sceny i kadr karty. Potem scena, talia i karta. Teksty rozmowy są gotowe.',['Antoni','Claude','Marcin']],
  ['m1','grafika','Awaria Ogrzewania','karta w panelu','Docelowa grafika. Dziś jest robocza.',['Antoni']],
  ['m1','nagranie','Mateusz Chytry','przed Politechniką, przy Mercedesie','mateusz-karty-01 i mateusz-karty-02.',['Antoni']],
@@ -529,7 +536,7 @@ const Z=[
  ['m3','tekst','Uzdrowiciel: zapowiedź karty','komis RTV przy placu Konstytucji','W M1 i M2 seans nic od razu nie daje. Przydałoby się jedno zdanie, że coś jeszcze przyjdzie.',['Antoni']],
  ['m3','proba','Uzdrowiciel i Pracownia Nowego','komis RTV, pracownia Nowego','Drugi seans daje kartę. Pracownia przychodzi, gdy Henryk zostaje pomocnikiem.',['Marcin','Testerzy']],
  ['m4','grafika','Człowiek w Czapce','karta w panelu','Docelowa grafika. Dziś jest robocza.',['Antoni']],
- ['m4','nagranie','Człowiek w Czapce','hala Dworca Centralnego','czapka-01, czapka-02 i czapka-03, jeśli Antoni chce. Teksty może poprawić.',['Antoni']],
+ ['m4','nagranie','Człowiek w Czapce','hala Dworca Centralnego','Od czapka-01 do czapka-04, jeśli Antoni chce. Teksty może poprawić.',['Antoni']],
  ['m4','nagranie','Nowy','pracownia Nowego','nowy-karty-01 i nowy-karty-02.',['Antoni']],
  ['m4','proba','Partia z Człowiekiem w Czapce','hala Dworca Centralnego, po M4','Wygrać partię, sprawdzić kartę i zabić nią dużą postać.',['Marcin','Testerzy']],
  ['m4','proba','Partia z Nowym','pracownia Nowego, po M4','Wygrać partię i sprawdzić, czy przychodzi karta.',['Marcin','Testerzy']],
@@ -554,7 +561,7 @@ function zostalo(){
 }
 function zostaloStart(){
  const il=f=>Z.filter(f).length,f=document.getElementById('zf'),br=I.filter(x=>['duel','find','mini'].includes(x.l)&&['plan','karta','prop'].includes(x.st));
- document.getElementById('zs').textContent='Do pełnego planu brakuje '+br.length+' kart: '+br.map(x=>x.t).join(', ')+'. Reszta to docelowe grafiki, nagrania, próby w grze i premiera zestawów. Kliknij osobę, żeby zobaczyć tylko jej zadania.';
+ document.getElementById('zs').textContent='Do pełnego planu brakuje '+br.length+' kart: '+br.map(x=>x.t).join(', ')+'. Reszta to dodawanie kart do talii, docelowe grafiki, nagrania, próby w grze i premiera zestawów. Kliknij osobę, żeby zobaczyć tylko jej zadania.';
  for(const k of ZK){const b=document.createElement('button');b.className='chip k';b.dataset.k=k;b.textContent=k+' ('+(k==='Wszystko'?Z.length:k==='Brakujące karty'?il(z=>z[1]==='karta'):il(z=>z[5].includes(k)))+')';b.onclick=()=>{zk=k;zostalo()};f.appendChild(b)}
  zostalo();
 }
