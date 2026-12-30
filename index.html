@@ -186,7 +186,7 @@ footer code{color:#FCF4CF}
   <p><a href="#zostalo">Co zostało do zrobienia, gdzie i kto</a></p>
   <p><a href="#dla-antoniego">Dla Antoniego: jakie sprawy i postacie dodać w grze</a></p>
   <div class="warn">Pełne spoilery. Tylko dla zespołu 1997, nie pokazywać graczom premiery.</div>
-  <div class="meta">Stan na 29.12.2026: opublikowana wersja kart 30, 72 karty i 36 źródeł. Wszystko z T-211 do T-222, T-226, T-227, T-230, T-232 do T-235, od T-237 do T-239 i scena T-197 działa w grze. Zapis kart: koszt: atak/zdrowie, przedmiot +atak/+zdrowie.</div>
+  <div class="meta">Stan na 29.12.2026: opublikowana wersja kart 31, 72 karty, 36 źródeł i 53 karty w sklepie. Wszystko z T-211 do T-222, T-226, T-227, T-230, T-232 do T-235, od T-237 do T-239 i scena T-197 działa w grze. Zapis kart: koszt: atak/zdrowie, przedmiot +atak/+zdrowie.</div>
  </div>
 </header>
 
@@ -388,7 +388,7 @@ const I=[
 // M1 sklep
 {l:'shop',c:'m1',st:'live',t:'Sklep się otwiera',r:'po ukończeniu M1 albo wcześniej, po wizycie na stoisku na Stadionie',d:'Po pierwszej partii Dresiarz podpowiada, gdzie jest stoisko. Cena: 5 $ x (koszt + 1) x rzadkość (1, 2, 4). Bez unikatowych, limit 3 kopie razem z kampanią. Od T-186 karty i sklep są w jednej zakładce „Karty” z filtrami.',src:'odblokowania.js: sprawdzSklep; sklep-core.js: dostep, oferta; D-13, D-19'},
 {l:'shop',c:'m1',st:'live',t:'8 kart z rezerwy D-10',r:'15-120 $',k:['Szarża'],d:'Działo Ostatni Argument, Gumotron, Magnetofon Kaszpirowski, Ładowarka Polowa, Pager z Giełdy, Skórzana Kurtka, Franek Kimono, Skejci spod Witosa. Do tego Adi „Zwolnij” 1: 0/2 Straż za 10 $, tylko ze sklepu.',src:'lk-engine.js: LK.swit97.RESERVE; T-087'},
-{l:'shop',c:'m1',st:'live',t:'9 kart broni i ubrań (T-090)',r:'10-120 $',d:'Klucz Warsztatowy, Buty Trekkingowe, Pałka Teleskopowa, Łapa Automatu, Wygodne Adidasy, Zimowy Płaszcz, Łom, Kij Treningowy, Kamizelka Ochronna. Zaimportowane, są w opublikowanej wersji kart.',src:'03_ODBIORY/T-090/karty.json'},
+{l:'shop',c:'m1',st:'live',t:'9 kart broni i ubrań (T-090)',r:'od premiery M1, 10-50 $',d:'Klucz Warsztatowy, Buty Trekkingowe, Pałka Teleskopowa, Łapa Automatu, Wygodne Adidasy, Zimowy Płaszcz, Łom, Kij Treningowy, Kamizelka Ochronna. W sklepie od wersji kart 31.',src:'03_ODBIORY/T-090/karty.json'},
 {l:'shop',c:'m1',st:'live',t:'Kolejne kopie kart przeciwników',r:'po pierwszej wygranej, 20-60 $',d:'Portier, Czajka, Gospodarz, Makumba, Sè-Bek, Tankist, Mentzen. Unikatowi Nowy i Wrona nigdy.',src:'panel/sklep-core.js: przeciwnicy'},
 {l:'mech',c:'m1',st:'live',t:'Akcja',r:'Zamieszanie na Centralnym',k:['Akcja'],d:'Pierwsza karta jednorazowa.',src:'lk-engine.js: os_zamieszanie'},
 {l:'mech',c:'m1',st:'live',t:'Zmrożenie',r:'Awaria Ogrzewania; postać traci najbliższy atak',k:['Zmrożenie'],d:'Zmrożona postać nie atakuje w swojej najbliższej turze. Adrian z Kminkowiczów zadaje 2 obrażenia każdej postaci, którą zmrozisz. W secie TGINB mrozi 5 kart.',src:'lk-engine.js: op shackle'},
@@ -410,7 +410,7 @@ const I=[
 {l:'find',c:'m3',st:'live',t:'Aparat na Film',r:'przedmiot 4: +2/+3 Immunitet, rzadka',k:['Immunitet'],d:'Świerk, zdjęcie przez szybę w biurze Romana. Karta od razu po udanym zdjęciu, także dla zapisów, które są już dalej. Kadr karty jest tymczasowy.',src:'kampania-1997.js: ZNALEZISKA[aparat]; mission.js lateFinds; T-239'},
 {l:'find',c:'m3',st:'live',t:'Pracownia Nowego',r:'tradycja 3: 3 użycia, sojusznik +1/+1',k:['Tradycja'],d:'Henryk zostaje pomocnikiem Nowego.',src:'kampania-1997.js: ZNALEZISKA[pracownia]; mission.js: lateFinds; T-214'},
 {l:'shop',c:'m3',st:'live',t:'Karty pominięte w M1 i M2',r:'20-60 $, jedna kopia',d:'Podróżny, Kolejarz, Czajka, Gospodarz i Radio. Tylko dla gracza, który skończył M2 i karty nie ma. Serwisant tak samo po M3, Pasażerka po finale. W ofercie od 27.12, Serwisant od 28.12.',src:'D-13; T-221'},
-{l:'shop',c:'m3',st:'live',t:'3 karty broni i ubrań (T-090)',r:'Pałka, Rękawica, Kamizelka „Druga Skóra”',d:'Od premiery M3. Zaimportowane, są w opublikowanej wersji kart.',src:'03_ODBIORY/T-090/karty.json'},
+{l:'shop',c:'m3',st:'live',t:'3 karty broni i ubrań (T-090)',r:'od premiery M3, 40-120 $',d:'Pałka „Przerwa Techniczna”, Rękawica „Port Szeregowy”, Kamizelka „Druga Skóra”. W sklepie od wersji kart 31.',src:'03_ODBIORY/T-090/karty.json'},
 {l:'mech',c:'m3',st:'live',t:'Tradycja',r:'karta zostająca na stole',k:['Tradycja'],d:'Pierwsza tradycja: Pracownia Nowego.',src:'D-10 pkt 3'},
 {l:'mech',c:'m3',st:'live',t:'Wampiryzm',r:'Uzdrowiciel z Polsatu i Stary Cinkciarz; obrażenia leczą herb',k:['Wampiryzm'],d:'Pierwsza karta, która leczy herb. Drugą jest Stary Cinkciarz.',src:'lk-engine.js: LK.KW_HELP.drain'},
 // M4
